@@ -82,4 +82,13 @@ For feature requests or bug reports, open an issue.
 
 ---
 
+## 🎥 TikTok Video Link
+
+Check out the project in action and see the odds visualized on TikTok:  
+
+[https://www.tiktok.com/@jacobhaseman/video/7564093862940101902?is_from_webapp=1&sender_device=pc]
+(https://www.tiktok.com/@jacobhaseman/video/7564093862940101902?is_from_webapp=1&sender_device=pc)
+
+---
+
 **Ready to see your odds? Start playing and good luck! 🍔🍟**
