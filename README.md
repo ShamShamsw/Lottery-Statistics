@@ -10,5 +10,4 @@ Calculate and visualize the expected number of prizes won over multiple days, gi
 
 ```bash
 python expected_prizes.py
-python plot_expected_prizes.py
 ```
