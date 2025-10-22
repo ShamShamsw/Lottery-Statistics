@@ -82,4 +82,4 @@ For feature requests or bug reports, open an issue.
 
 ---
 
-**Ready to see your odds? Start playing—and good luck! 🍔🍟**
+**Ready to see your odds? Start playing and good luck! 🍔🍟**
