@@ -1,13 +1,85 @@
-# Lottery Statistics
+# 🎲 McDonald's Monopoly Prize Odds & Statistics
 
-Calculate and visualize the expected number of prizes won over multiple days, given ticket odds and number of tickets per day.
+Want to know your chances of winning free food with McDonald's Monopoly?  
+This project helps you **calculate and visualize your expected prizes** based on how many days you play and your daily ticket entries.
 
-## Features (Monopoly example October 6 - November 2nd)
-- Computes expected prizes for 1–27 days
-- Plots expected prizes vs. days
+---
 
-## Usage
+## 📊 What Does This Do?
 
-```bash
-python expected_prizes.py
+- **Calculates** the expected number of food prizes you can win for any number of days you play (up to 27 days).
+- **Visualizes** your results with a clear, easy-to-read plot:  
+  *See at a glance how your odds add up!*
+
+---
+
+## 🧮 How It Works
+
+- **Each day:** You can enter up to **10 tickets** (codes).
+- **Each ticket:** Has about a **1 in 5.25 chance** of winning a food prize.
+- **Timeframe:** Example calculations use the Monopoly event dates (October 6 – November 2).
+
+---
+
+## 🚀 How to Use
+
+1. **Clone this repo**  
+   ```bash
+   git clone https://github.com/yourusername/yourrepo.git
+   cd yourrepo
+   ```
+
+2. **Run the script**  
+   ```bash
+   python expected_prizes.py
+   ```
+
+3. **See the results:**  
+   - Console output: Table of expected prizes for each day played.
+   - Pop-up chart: "Expected Number of Prizes vs Days Played"
+
+---
+
+## 📈 Example Output
+
 ```
+Days   Expected Prizes
+1      1.91
+2      3.81
+...
+27     51.43
+```
+*Chart shows your expected prize count rising as you play more days.*
+
+---
+
+## 🥇 Why Use This?
+
+- Plan your Monopoly entries for the best chance at free food!
+- Visualize whether it’s worth playing every day.
+- Great for sharing stats with friends or on social media.
+
+---
+
+## ✨ Customization
+
+- Change `NUM_TICKETS_PER_DAY` and `ODDS_PER_TICKET` in `expected_prizes.py` for other lottery-style promotions.
+- Extend the script to different prize types or odds.
+
+---
+
+## 🛠 Requirements
+
+- Python 3.x
+- [matplotlib](https://matplotlib.org/) (`pip install matplotlib`)
+
+---
+
+## 📬 Contributions
+
+Pull requests welcome!  
+For feature requests or bug reports, open an issue.
+
+---
+
+**Ready to see your odds? Start playing—and good luck! 🍔🍟**
